@@ -157,10 +157,7 @@ if (import.meta.vitest) {
 
     it("gets a nested value", () => {
       expect(
-        dataGet(new Map([["foo", new Map([["bar", "baz"]]) as RecursiveMap]]), [
-          "foo",
-          "bar",
-        ]),
+        dataGet(new Map([["foo", new Map([["bar", "baz"]])]]), ["foo", "bar"]),
       ).toBe("baz");
     });
 
